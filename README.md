@@ -62,3 +62,4 @@ Turn on encryption for new rooms from day one and confirm every team member has 
 Riot Desktop Matrix is a client for the Matrix protocol, and Matrix is an open standard maintained independently. Version behaviour and server compatibility differ across deployments and releases, so check the project's own documentation before relying on any specific detail here.
 
 <!-- m:caac4cd83e -->
+
